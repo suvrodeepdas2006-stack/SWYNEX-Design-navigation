@@ -1,0 +1,8 @@
+﻿Test ID,Scenario,Test steps,Expected result,Observed result / status,Test date
+TC-01,Normal completion,Open JOB-0001; complete it; verify detail/list status,Status changes from open to closed and is reflected in list,Passed (reported by user),2026-12-31
+TC-02,Already-closed safeguard,Open JOB-0006; attempt completion,Completion rejected; status remains closed,Passed (reported by user),2026-12-31
+TC-03,Empty list,Test Tools > Empty list,No jobs available message; no crash,Not run,
+TC-04,Missing route argument,Test Tools > Open with no arguments,Missing or invalid job ID error; no crash,Not run,
+TC-05,Wrong argument type,Test Tools > Open with bad argument,Missing or invalid job ID error; no crash,Not run,
+TC-06,Missing fields,Test Tools > Add missing-field job; open TEST-MISSING,Slot and technician visibly show ⚠ Missing,Not run,
+TC-07,Unknown job ID,Test Tools > Open unknown ID,No job found with ID JOB-9999; no crash,Not run,
